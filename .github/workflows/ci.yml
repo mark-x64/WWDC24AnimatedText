@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    name: Build on ${{ matrix.platform }}
+    runs-on: macos-15
+    strategy:
+      matrix:
+        platform: [iOS, macOS]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build (${{ matrix.platform }})
+        run: |
+          if [ "${{ matrix.platform }}" = "iOS" ]; then
+            xcodebuild build \
+              -scheme AnimatedText \
+              -destination 'generic/platform=iOS' \
+              | xcpretty
+          else
+            xcodebuild build \
+              -scheme AnimatedText \
+              -destination 'generic/platform=macOS' \
+              | xcpretty
+          fi

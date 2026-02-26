@@ -1,5 +1,10 @@
 # AnimatedText
 
+[![CI](https://github.com/YOUR_USERNAME/AnimatedText/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/AnimatedText/actions/workflows/ci.yml)
+[![Swift 5.9+](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
+[![SPM compatible](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A SwiftUI package that renders text with a character-by-character animated font transition, inspired by the WWDC24 typography animation style.
 
 Each character independently animates between two font states (size, weight, and width), creating a fluid ripple-like effect across the text.

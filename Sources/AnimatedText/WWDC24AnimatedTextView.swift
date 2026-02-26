@@ -3,7 +3,16 @@ import SwiftUI
 /// A SwiftUI view that renders text with a character-by-character animated font transition,
 /// inspired by the WWDC24 typography animation style.
 ///
-/// Trigger the animation by toggling the `toggle` binding.
+/// Each character independently animates its font size, weight, and width,
+/// creating a ripple-like effect across the entire string.
+///
+/// ```swift
+/// @State private var toggle = false
+///
+/// WWDC24AnimatedTextView("Hello!", toggle: toggle)
+///
+/// Button("Animate") { toggle.toggle() }
+/// ```
 public struct WWDC24AnimatedTextView: View {
     var text: String
     var animation: Animation
@@ -19,6 +28,20 @@ public struct WWDC24AnimatedTextView: View {
 
     @StateObject private var fontSettings: FontSettings
 
+    /// Creates an animated text view.
+    ///
+    /// - Parameters:
+    ///   - text: The string to display and animate.
+    ///   - toggle: Flip this value to trigger one full animation cycle (thin → bold).
+    ///   - animation: The SwiftUI animation curve applied to each character. Defaults to `.easeInOut`.
+    ///   - targetFontSize: Font size in the "large" state. Defaults to `40`.
+    ///   - minimumFontSize: Font size in the "small" state. Defaults to `30`.
+    ///   - targetFontWeight: Font weight in the "bold" state. Defaults to `.semibold`.
+    ///   - minimumFontWeight: Font weight in the "thin" state. Defaults to `.ultraLight`.
+    ///   - targetFontWidth: Font width in the "wide" state. Defaults to `.expanded`.
+    ///   - minimumFontWidth: Font width in the "narrow" state. Defaults to `.compressed`.
+    ///   - delayBetweenSwitch: Seconds to wait between the two animation phases. Defaults to `3`.
+    ///   - delayBetweenCharacter: Total seconds spread across all character delays. Defaults to `2`.
     public init(
         _ text: String,
         toggle: Bool,
