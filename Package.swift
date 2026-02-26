@@ -19,5 +19,10 @@ let package = Package(
         .target(
             name: "AnimatedText"
         ),
+        .target(
+            name: "AnimatedTextExamples",
+            dependencies: ["AnimatedText"],
+            path: "Examples"
+        ),
     ]
 )
