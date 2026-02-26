@@ -22,14 +22,14 @@ Each character independently animates between two font states (size, weight, and
 In Xcode, go to **File → Add Package Dependencies** and enter the repository URL:
 
 ```
-https://github.com/mark-x64/AnimatedText
+https://github.com/mark-x64/WWDC24AnimatedText
 ```
 
 Or add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/mark-x64/AnimatedText", from: "1.0.0")
+    .package(url: "https://github.com/mark-x64/WWDC24AnimatedText", from: "1.0.0")
 ]
 ```
 
