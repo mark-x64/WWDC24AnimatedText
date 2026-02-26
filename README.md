@@ -1,6 +1,6 @@
 # WWDC24AnimatedText
 
-[![CI](https://github.com/mark-x64/AnimatedText/actions/workflows/ci.yml/badge.svg)](https://github.com/mark-x64/AnimatedText/actions/workflows/ci.yml)
+[![CI](https://github.com/mark-x64/WWDC24AnimatedText/actions/workflows/ci.yml/badge.svg)](https://github.com/mark-x64/WWDC24AnimatedText/actions/workflows/ci.yml)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 [![SPM compatible](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
