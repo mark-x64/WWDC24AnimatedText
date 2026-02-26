@@ -1,5 +1,5 @@
 import SwiftUI
-import AnimatedText
+import WWDC24AnimatedText
 
 #if DEBUG
 private struct PreviewContainer: View {

@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "AnimatedText",
+    name: "WWDC24AnimatedText",
     platforms: [
         .iOS(.v17),
         .macOS(.v14),
@@ -11,17 +11,18 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "AnimatedText",
-            targets: ["AnimatedText"]
+            name: "WWDC24AnimatedText",
+            targets: ["WWDC24AnimatedText"]
         ),
     ],
     targets: [
         .target(
-            name: "AnimatedText"
+            name: "WWDC24AnimatedText",
+            path: "Sources/AnimatedText"
         ),
         .target(
-            name: "AnimatedTextExamples",
-            dependencies: ["AnimatedText"],
+            name: "WWDC24AnimatedTextExamples",
+            dependencies: ["WWDC24AnimatedText"],
             path: "Examples"
         ),
     ]

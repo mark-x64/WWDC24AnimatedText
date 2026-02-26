@@ -1,6 +1,6 @@
-# AnimatedText
+# WWDC24AnimatedText
 
-[![CI](https://github.com/YOUR_USERNAME/AnimatedText/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/AnimatedText/actions/workflows/ci.yml)
+[![CI](https://github.com/mark-x64/AnimatedText/actions/workflows/ci.yml/badge.svg)](https://github.com/mark-x64/AnimatedText/actions/workflows/ci.yml)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 [![SPM compatible](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -22,14 +22,14 @@ Each character independently animates between two font states (size, weight, and
 In Xcode, go to **File → Add Package Dependencies** and enter the repository URL:
 
 ```
-https://github.com/YOUR_USERNAME/AnimatedText
+https://github.com/mark-x64/AnimatedText
 ```
 
 Or add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/YOUR_USERNAME/AnimatedText", from: "1.0.0")
+    .package(url: "https://github.com/mark-x64/AnimatedText", from: "1.0.0")
 ]
 ```
 
@@ -37,7 +37,7 @@ dependencies: [
 
 ```swift
 import SwiftUI
-import AnimatedText
+import WWDC24AnimatedText
 
 struct ContentView: View {
     @State private var toggle = false
