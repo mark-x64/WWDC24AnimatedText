@@ -5,6 +5,8 @@
 [![SPM compatible](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+![TEST](https://github.com/user-attachments/assets/80df6aa6-b759-40eb-876c-d736231982e8)
+
 A SwiftUI package that renders text with a character-by-character animated font transition, inspired by the WWDC24 typography animation style.
 
 Each character independently animates between two font states (size, weight, and width), creating a fluid ripple-like effect across the text.
